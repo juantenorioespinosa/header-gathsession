@@ -1,0 +1,33 @@
+@use 'sass:color'; // 1. Importa el módulo de color nativo de Sass para evitar "Deprecation Warnings"
+@use '../abstracts/variables' as *;
+
+.btn {
+  // Disposición 
+  width: 240px;
+  height: 60px;
+
+  // Tipografia
+  font-family: $font-main;
+  font-size: 18px;
+  font-weight: 400;
+
+  display: inline-block;
+  padding: 16px 68px;
+  text-decoration: none;
+  border:none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  // Estilos
+  &--primary {
+    background-color: $color-pink;
+    color: $color-white;
+    // Esquinas: Arriba-Iq, Arriba-Der, Abajo-Der, Abajo-Iq (este a 0)
+    border-radius: 20px 20px 20px 0px; 
+
+    &:hover {
+      //background-color: darken($color-pink, 8%);
+      background-color: color.adjust($color-pink, $lightness: -8%);  // Se oscurece un poco al pasar el ratón
+    }
+  }
+}

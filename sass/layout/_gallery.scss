@@ -1,0 +1,80 @@
+@use '../abstracts/variables' as *;
+
+.hero__gallery {
+  display: grid;                     
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 24px;                         
+  max-width: 808px;                  
+  width: 100%;        // Permite que la galería sea elástica en pantallas medianas                   
+  align-items: end;   // Alinea las tarjetas en la base del grid para jugar con las altura
+  
+  // Permite que las elipses se posicionen de forma absoluta tomando esta caja como referencia
+  position: relative;
+}
+
+// Bloque completo para el control de las elipses decorativas
+.hero__ellipse {
+  position: absolute;       // Saca las elipses del flujo del Grid para que floten libremente
+  z-index: -1;              // Las manda al fondo del todo, por detrás de las tarjetas .card
+
+  // Ajustes individuales de posición
+  &--1 {
+    top: -70px;            // Empuja la primera elipse hacia arriba (valor negativo sube)
+    right: -330px;         // Desplaza la primera elipse hacia la derecha
+    width: 1102px;         // Ancho exacto medido en el panel de Figma
+    height: 1102px;        // Alto exacto medido en el panel de Figma
+  }
+
+  &--2 {
+    top: 200px;            // Empuja la segunda elipse hacia abajo (valor positivo baja)
+    right: -320px;         // Desplaza la segunda elipse hacia la derecha        
+    width: 850px;
+    height: 850px;
+  }
+}
+
+.card {
+  position: relative;       // Permite controlar capas internas si hiciera falta en el futuro         
+  overflow: hidden;         // Obliga a la imagen interna a respetar el redondeado de la tarjeta  
+  border-radius: 90px;
+  width: 240px;             // Ancho común en todas las tarjetas
+
+  &__img {
+    width: 100%;            // Fuerza a la foto a ocupar todo el ancho de su tarjeta          
+    height: 100%;           // Fuerza a la foto a ocupar todo el alto de su tarjeta        
+    object-fit: cover;      // Recorta la imagen para que no se deforme       
+    display: block;         // Elimina el espacio en blanco que los elementos inline dejan debajo  
+  }
+
+  // Alto común en las tarjetas morada, amarilla y naranja
+  &--purple, --yellow, --orange {
+    height: 509px;
+  }
+
+  // Alto común en las tarjetas cyan y rosa
+  &--cyan, --pink {
+    height: 240px;
+  }
+
+  // POSICIONAMIENTO INDIVIDUAL DE LAS TARJETAS:
+  &--purple {
+    grid-column: 1 / 2;          
+  }
+
+  &--cyan {
+    grid-column: 2 / 3;              
+  }
+
+  &--yellow {
+    grid-column: 3 / 4;
+    transform: translateY(-130px);        
+  }
+
+  &--pink {
+    grid-column: 1 / 2;              
+  }
+
+  &--orange {
+    grid-column: 2 / 3;              
+  }
+}

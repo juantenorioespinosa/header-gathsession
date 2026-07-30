@@ -1,0 +1,164 @@
+@use '../abstracts/variables' as *;
+
+.hero {
+  width: 100%;
+  padding: 60px 0;
+
+  &__container {
+    max-width: 1920px;
+    margin-top: 0;
+    margin-right: 160px;
+    margin-bottom: 0;
+    margin-left: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; // Mantiene el texto pegado a la izquierda y la galería a la derecha cuando el contenedor se estira
+    gap: 27px;
+  }
+
+  &__content {
+    flex: 1; // Ocupa el espacio proporcional a la izquierda
+    max-width: 784px;
+    margin-top: -150px; // Tiramos de la sección hacia arriba
+  }
+
+  &__title {
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+
+  &__text {
+    max-width: 648px;
+    color: $color-gray;
+    
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 32px; // Separación horizontal entre el botón y el enlace
+  }
+
+  &__link-more {
+    color: $color-white;
+    font-family: $font-main;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    
+    text-decoration-style: solid;
+    text-decoration-skip-ink: none;
+    text-decoration-thickness: auto;
+    text-underline-offset: 2px;         // Separa la línea del texto para que no quede pegada
+    text-underline-position: from-font;
+    text-decoration: none; // Quita el subrayado global a todo el enlace
+    display: inline-flex;  // Para que se ajuste al contenido
+    align-items: center;
+    gap: 15px; // Separa el texto "Learn More" de la flecha
+    transition: color 0.3s ease;
+  }
+
+  &__link-text {
+  text-decoration: underline; // 2. Subraya SOLO el texto
+  text-underline-offset: 2px; 
+  }
+
+  &__link-arrow {
+    width: 20px;   // Controla el largo visual de la flecha
+    height: 20px;
+    transition: transform 0.3s ease;
+
+    path {
+      // Controla el grosor de la línea del SVG
+      stroke-width: 3px; 
+    }
+  }
+
+  // Efecto Hover
+  &__link-more:hover {
+    color: $color-pink;
+
+    .hero__link-arrow {
+      // Al hacer hover, mantenemos los 90deg de Figma y añadimos el desplazamiento hacia arriba/derecha
+      transform: rotate(90deg) translateY(-4px); 
+    }
+  }
+
+  // --- GRID DE LAS FOTOS ---
+  &__gallery {
+    flex: 1;
+    display: grid;
+    // Creamos 3 columnas del mismo tamaño
+    grid-template-columns: repeat(3, 1fr); 
+    // Creamos las filas automáticas según diseño
+    grid-auto-rows: minmax(150px, auto); 
+    gap: 20px; // El espacio exacto entre tarjetas que marque tu Figma
+    max-width: 808px;
+  }
+}
+
+// --- Estilos base de las Tarjetas (Cards) ---
+.card {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end; // Hace que la foto se alinee abajo como en el diseño
+  
+  // border-radius exacto de Figma
+  border-radius: 90px; 
+
+  &__img {
+    max-width: 240px;
+    height: 100%;
+    object-fit: cover; // Evita que la foto se deforme al estirarse
+  }
+
+  // Colores de fondo dinámicos usando las variables
+  &--purple { background-color: $color-purple; }
+  &--cyan   { background-color: $color-cyan; }
+  &--yellow { background-color: $color-yellow; }
+  &--pink   { background-color: $color-pink; }
+  &--orange { background-color: $color-orange; }
+
+  // --- Posicionamiento y control del mosaico con CSS Grid ---
+  // Tarjeta 1: Chico Morado (Columna 1, ocupa 2 filas de alto)
+  &--purple { 
+    background-color: $color-purple; 
+    grid-column: 1;
+    grid-row: 1 / span 2; 
+  }
+
+  // Tarjeta 2: Chica Celeste (Columna 2, empieza en fila 1 pero es más baja)
+  &--cyan { 
+    background-color: $color-cyan; 
+    grid-column: 2;
+    grid-row: 1 / span 1;
+  }
+
+  // Tarjeta 3: Chica Gafas/Amarillo (Columna 3, está desplazada y ocupa mucho alto)
+  &--yellow { 
+    background-color: $color-yellow; 
+    grid-column: 3;
+    grid-row: 2 / span 2; // Empieza en la fila 2 y se estira hacia abajo
+  }
+
+  // Tarjeta 4: Chica Pelirroja/Rosa (Columna 1, va justo debajo del chico morado)
+  &--pink { 
+    background-color: $color-pink; 
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  // Tarjeta 5: Chico Gafas/Naranja (Columna 2, va debajo de la chica celeste)
+  &--orange { 
+    background-color: $color-orange; 
+    grid-column: 2;
+    grid-row: 2 / span 2;
+  }
+}

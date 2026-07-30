@@ -1,0 +1,36 @@
+@use '../abstracts/variables' as *; // Importa las variables del proyecto
+
+.features {
+  display: flex;             // Alinea las 3 características en horizontal (una al lado de otra)
+  flex-direction: row;       // Fuerza a que se organicen como una fila
+  gap: 48px;                 // Distancia de separación horizontal entre cada característica
+  margin-top: -100px;         // Tiramos de la sección hacia arriba para que invada el Hero__container
+  margin-left: 160px;
+  margin-bottom: 117px;
+
+  &__item {
+    display: flex;           // Alinea la cajita gris del icono y el texto en la misma línea horizontal
+    align-items: center;     // Centra verticalmente el texto con respecto a la cajita gris del icono
+    gap: 16px;               // Espacio de separación entre la cajita gris y el inicio del texto
+  }
+
+  &__icon-box {
+    width: 64px;             // Ancho total de la cajita gris
+    height: 64px;            // Alto total de la cajita gris
+    background-color: rgba($color-white, 0.08); // Fondo gris claro translúcido usando el blanco con opacidad
+    border-radius: 16px;     // Redondeado pronunciado de las esquinas de la caja (míralo en Figma)
+    display: flex;           // Activam flex en la cajita para dominar el SVG interno
+    align-items: center;     // Centra el SVG verticalmente dentro de la caja gris
+    justify-content: center; // Centra el SVG horizontalmente dentro de la caja gris
+    flex-shrink: 0;          // Evita que la cajita se aplaste si el contenedor se estrecha
+  }
+
+  &__text {
+    color: $color-white;     
+    font-family: $font-main; 
+    font-size: 18px;         
+    font-weight: 600;        
+    line-height: 1.4;        // Interlineado cerrado para que las dos palabras queden bien juntas
+    margin: 0;               // Elimina los márgenes por defecto del navegador en las <p>
+  }
+}

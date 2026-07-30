@@ -1,0 +1,74 @@
+@use '../abstracts/variables' as *;
+
+.header {
+  width: 100%;
+  padding: 25px 0; // Espaciado arriba y abajo de la barra
+  
+  &__container {
+    max-width: 1920px; // Evita que se estire demasiado en pantallas de 1920px
+    margin-top: 0;
+    margin-right: 260px;
+    margin-bottom: 0;
+    margin-left: 160px;
+    padding: 0 20px;   // Margen de seguridad en los lados
+    display: flex;
+    justify-content: space-between; // Separa Logo, Menú y Enlaces
+    align-items: center;
+  }
+}
+
+.nav {
+  &__list {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;         // Separación horizontal entre enlaces
+    list-style: none;  // Quita los puntitos de la lista
+  }
+
+  &__link {
+    color: $color-gray;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 400;
+    position: relative; // Obligatorio para posicionar la barrita respecto al texto al hacer hover
+    display: inline-block; // Asegura que el contenedor mida lo correcto
+    transition: color 0.3s ease;
+
+    // 2. Crea la barrita inferior pero oculta por defecto
+    &::after {
+      content: '';        // Obligatorio para que el navegador renderice el pseudoelemento
+      position: absolute;
+      bottom: -15px;      // La separación vertical desde el texto
+      left: 0;            // Centrado de la barrita
+      width: 60%;         // Controla el ancho (no ocupa el 100%)
+      height: 4px;        // El grosor de la barrita
+      background-color: $color-pink;
+      border-radius: 10px; // Hace la barrita redondeada en las esquinas
+      opacity: 0;         // Invisible por defecto
+      transform: translateY(5px); // Pequeño efecto de animación al subir
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    // 3. Al hacer HOVER (over), cambia el color del texto y muestra la barrita
+    &:hover {
+      color: $color-white; // Brilla en blanco al pasar el ratón
+
+      &::after {
+        opacity: 1;       // Se vuelve visible
+        transform: translateY(0); // Sube a su posición final
+      }
+    }
+  }
+}
+
+.logo {
+  font-family: $font-logo;
+  font-size: 36px;
+  font-weight: 700;
+  color: $color-white; // El resto del texto ("Session") se queda blanco
+
+  &__pink {
+    color: $color-pink; // "Gath" y el "." se pintan de rosa automáticamente
+  }
+}

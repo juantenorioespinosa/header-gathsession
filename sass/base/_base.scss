@@ -1,0 +1,21 @@
+// 1. Primero cargamos las variables para poder usarlas aquí abajo
+@use '../abstracts/variables' as *; 
+
+// 2. Cargamos los archivos que ya tenías del profesor
+@use 'animations';
+@use 'reset';
+@use 'typography';
+
+// 3. Estilos globales de nuestro proyecto
+body {
+  font-family: $font-main;
+  background-color: $color-black;
+  color: $color-white;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.logo {
+  font-family: $font-logo;
+  font-weight: 700;
+}

@@ -1,0 +1,193 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Proyectos XX - Nombre del proyecto</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <!-- Google Fonts: Poppins y Merriweather -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body>
+  <!-- Barra de navegación superior -->
+  <header class="header">
+    <div class="header__container">
+      <h1 class="logo">
+        <span class="logo__pink">Gath</span>Session<span class="logo__pink">.</span>
+      </h1>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#features" class="nav__link">Features</a></li>
+          <li><a href="#blog" class="nav__link">Blog</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+          <li><a href="#about us" class="nav__link">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido principal de la página -->
+  <main class="main">
+    
+    <!-- Sección Hero (la parte fuerte con el Grid) -->
+    <section class="hero">
+      <div class="hero__container">
+        
+        <!-- Bloque Izquierdo: Textos y Acciones -->
+        <div class="hero__content">
+          <h2 class="hero__title">Build your best community starting from here.</h2>
+          <p class="hero__text">Meet and communicate with the best people to run projects, events or other activities in a more effective and fun way.</p>
+          <div class="hero__actions">
+            <button class="btn btn--primary">Get Started</button>
+            <a href="#learn more" class="hero__link-more">
+              <span class="hero__link-text">Learn More</span>
+              <!-- Reemplazamos el span por este SVG -->
+              <svg class="hero__link-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 12H22M22 12L14 4M22 12L14 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bloque Derecho: Grid de Fotos -->
+        <div class="hero__gallery">
+          <!-- Elementos decorativos de fondo (Elipses) -->
+          <!-- NOTA: Van al principio del contenedor para posicionarlos detrás con z-index -->
+          <img src="img/ellipse-1.svg" alt="" class="hero__ellipse hero__ellipse--1" aria-hidden="true">
+          <img src="img/ellipse-2.svg" alt="" class="hero__ellipse hero__ellipse--2" aria-hidden="true">
+
+          <!-- Tarjeta 1: Chico arriba izquierda (Morado) -->
+          <!-- NOTA: Se exporta en PNG desde Figma para que mantenga el fondo de color integrado nativamente y no haga falta meter background-color por CSS -->
+          <div class="card card--purple">
+            <img src="img/user1.png" alt="User 1" class="card__img">
+          </div>
+          
+          <!-- Tarjeta 2: Chica arriba centro (Celeste) -->
+          <div class="card card--cyan">
+            <img src="img/user2.png" alt="User 2" class="card__img">
+          </div>
+
+          <!-- Tarjeta 3: Chica derecha (Amarillo) -->
+          <div class="card card--yellow">
+            <img src="img/user3.png" alt="User 3" class="card__img">
+          </div>
+
+          <!-- Tarjeta 4: Chica abajo izquierda (Rosa) -->
+          <div class="card card--pink">
+            <img src="img/user4.png" alt="User 4" class="card__img">
+          </div>
+
+          <!-- Tarjeta 5: Chico abajo centro (Naranja) -->
+          <div class="card card--orange">
+            <img src="img/user5.png" alt="User 5" class="card__img">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sección de Características (Features inferiores) -->
+    <section class="features">
+      <!-- Característica 1: Build Community -->
+      <div class="features__item">
+        <div class="features__icon-box">
+          <!-- Icono SVG (copiar path de Figma) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <g clip-path="url(#clip0_537_61)">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M31.4872 23.7068C29.9226 24.5322 28.1408 24.9995 26.2508 24.9995C20.0418 24.9995 15.0009 19.9586 15.0009 13.7495C15.0009 7.54046 20.0418 2.49957 26.2508 2.49957C31.984 2.49957 36.7208 6.79774 37.4135 12.3445C37.499 13.0291 37.0126 13.6545 36.3281 13.74C35.6435 13.8254 35.0185 13.3391 34.9331 12.6545C34.394 8.34092 30.7095 4.99956 26.2508 4.99956C21.4218 4.99956 17.5009 8.92046 17.5009 13.7495C17.5009 18.5786 21.4218 22.4995 26.2508 22.4995C27.8436 22.4995 29.3376 22.0731 30.6245 21.3281C30.7535 21.2536 31.094 21.0995 31.6249 21.1731C32.1063 21.2395 33.2899 21.565 34.3849 21.8836C34.0663 20.7886 33.7408 19.605 33.6744 19.1236C33.6008 18.5927 33.7549 18.2522 33.8294 18.1232C34.0322 17.7732 34.2113 17.4082 34.3644 17.03C34.6235 16.3904 35.3531 16.0818 35.9922 16.3409C36.6317 16.6 36.9403 17.3295 36.6812 17.9691C36.5403 18.3168 36.3822 18.6563 36.2081 18.9859L37.4435 23.3749C37.5831 23.819 37.464 24.304 37.1349 24.6336C36.8053 24.9627 36.3203 25.0818 35.8762 24.9422L31.4872 23.7068Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M22.5 12.5H30C30.69 12.5 31.25 11.94 31.25 11.25C31.25 10.56 30.69 10 30 10H22.5C21.81 10 21.25 10.56 21.25 11.25C21.25 11.94 21.81 12.5 22.5 12.5Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M22.5 17.5H30C30.69 17.5 31.25 16.94 31.25 16.25C31.25 15.56 30.69 15 30 15H22.5C21.81 15 21.25 15.56 21.25 16.25C21.25 16.94 21.81 17.5 22.5 17.5Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M3.70687 25.5438C2.93625 24.0731 2.5 22.3994 2.5 20.625C2.5 14.7606 7.26062 10 13.125 10C14.4438 10 15.7062 10.2412 16.8719 10.6806C17.4412 10.8956 17.7731 11.4894 17.6581 12.0869C17.5544 12.625 17.5 13.1813 17.5 13.75C17.5 17.3256 19.6494 20.4025 22.725 21.76C23.2819 22.0056 23.5806 22.6169 23.4331 23.2069C22.2781 27.825 18.0981 31.25 13.125 31.25C11.3506 31.25 9.67688 30.8137 8.20625 30.0431L4.12437 31.1925C3.68 31.3319 3.19562 31.2131 2.86625 30.8838C2.53687 30.5544 2.41812 30.07 2.5575 29.6256L3.70687 25.5438ZM15.0463 12.7294C14.4306 12.5794 13.7869 12.5 13.125 12.5C8.64062 12.5 5 16.1406 5 20.625C5 22.1038 5.39563 23.4913 6.0875 24.6863C6.16125 24.8131 6.31562 25.15 6.24312 25.6738C6.18312 26.1069 5.9 27.1456 5.61313 28.1369C6.60438 27.85 7.64312 27.5669 8.07625 27.5069C8.6 27.4344 8.93687 27.5888 9.06375 27.6625C10.2587 28.3544 11.6462 28.75 13.125 28.75C16.5819 28.75 19.5369 26.5869 20.71 23.5413C17.3012 21.6075 15 17.9456 15 13.75C15 13.4062 15.0156 13.0656 15.0463 12.7294Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M22.2156 22.9012C23.45 23.4469 24.815 23.75 26.25 23.75C28.0706 23.75 29.7788 23.2625 31.25 22.4106C31.3188 22.3706 31.705 22.4469 32.235 22.5806C33.1913 23.9825 33.75 25.6762 33.75 27.5C33.75 29.0931 33.3231 30.5875 32.5781 31.875C32.4469 32.1006 33.75 36.25 33.75 36.25C33.75 36.25 29.6006 34.9469 29.375 35.0781C28.0875 35.8231 26.5931 36.25 25 36.25C20.82 36.25 17.32 33.3125 16.455 29.3906C19.2938 28.31 21.4738 25.89 22.2206 22.9037L22.2156 22.9012Z" fill="#DB2A6B"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M20.9806 22.7062C20.9969 22.6012 21.0275 22.4962 21.0731 22.3937C21.3531 21.7637 22.09 21.4794 22.7206 21.7581C23.8006 22.2356 24.9944 22.5 26.25 22.5C27.8425 22.5 29.3369 22.0737 30.6238 21.3287C30.7556 21.2525 30.9944 21.1419 31.3563 21.1506C31.5531 21.155 31.9888 21.2294 32.54 21.3681C32.8369 21.4431 33.0956 21.6237 33.2681 21.8762C34.3606 23.4794 35 25.4156 35 27.5C35 29.1587 34.595 30.7231 33.8794 32.1012L34.9425 35.8756C35.0819 36.32 34.9631 36.8044 34.6338 37.1337C34.3044 37.4631 33.82 37.5819 33.3756 37.4425L29.6013 36.3794C28.2231 37.095 26.6588 37.5 25 37.5C20.2225 37.5 16.2231 34.1419 15.2344 29.6594C15.1013 29.0544 15.4313 28.4425 16.0106 28.2219C18.4369 27.2987 20.3088 25.2456 20.9806 22.7062ZM31.4738 23.7137C29.9125 24.535 28.135 25 26.25 25C25.1238 25 24.0356 24.8337 23.0094 24.525C22.0569 26.935 20.2481 28.915 17.9588 30.0869C19.0131 32.9537 21.77 35 25 35C26.365 35 27.6456 34.635 28.7488 33.9962C28.8744 33.9231 29.2063 33.7694 29.7238 33.8406C30.1088 33.8937 31.005 34.1356 31.8894 34.3894C31.6356 33.505 31.3938 32.6087 31.3406 32.2237C31.2694 31.7062 31.4231 31.3744 31.4963 31.2487C32.135 30.1456 32.5 28.865 32.5 27.5C32.5 26.1194 32.1263 24.825 31.4738 23.7137Z" fill="white"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_537_61">
+                <rect width="40" height="40" fill="white"/>
+              </clipPath>
+            </defs>
+          </svg>
+        </div>  
+        <!-- Texto de la característica -->
+        <p class="features__text">Build<br>Community</p>
+      </div>
+
+      <!-- Característica 2: Share Events -->
+      <div class="features__item">
+        <div class="features__icon-box">
+          <!-- Icono SVG (copiar path de Figma) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <g clip-path="url(#clip0_537_73)">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M36.25 18.75V11.25C36.25 9.5925 35.5913 8.0025 34.4194 6.83063C33.2475 5.65875 31.6575 5 30 5C24.4513 5 15.5487 5 10 5C8.3425 5 6.75249 5.65875 5.58062 6.83063C4.40874 8.0025 3.75 9.5925 3.75 11.25C3.75 16.7987 3.75 25.7013 3.75 31.25C3.75 32.9075 4.40874 34.4975 5.58062 35.6694C6.75249 36.8413 8.3425 37.5 10 37.5C15.5487 37.5 24.4513 37.5 30 37.5C31.6575 37.5 33.2475 36.8413 34.4194 35.6694C35.5913 34.4975 36.25 32.9075 36.25 31.25C36.25 30.85 36.25 24.1825 36.25 23.75C36.25 23.06 35.69 22.5 35 22.5C34.31 22.5 33.75 23.06 33.75 23.75V31.25C33.75 32.2444 33.355 33.1981 32.6519 33.9019C31.9481 34.605 30.9944 35 30 35C24.4513 35 15.5487 35 10 35C9.00563 35 8.05187 34.605 7.34812 33.9019C6.64499 33.1981 6.25 32.2444 6.25 31.25C6.25 25.7013 6.25 16.7987 6.25 11.25C6.25 10.2556 6.64499 9.30188 7.34812 8.59813C8.05187 7.895 9.00563 7.5 10 7.5C15.5487 7.5 24.4513 7.5 30 7.5C30.9944 7.5 31.9481 7.895 32.6519 8.59813C33.355 9.30188 33.75 10.2556 33.75 11.25C33.75 15.3269 33.75 13.7131 33.75 18.75C33.75 19.44 34.31 20 35 20C35.69 20 36.25 19.44 36.25 18.75Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M35 11.2492C35 9.92319 34.4731 8.65133 33.5356 7.71363C32.5981 6.77614 31.3263 6.24927 30 6.24927C24.4513 6.24927 15.5487 6.24927 10 6.24927C8.67375 6.24927 7.40187 6.77614 6.46437 7.71363C5.52687 8.65133 5 9.92319 5 11.2492C5 13.7492 5 16.2492 5 16.2492H35V11.2492Z" fill="#DB2A6B"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M36.25 11.2492C36.25 9.59153 35.5913 8.00196 34.4194 6.82989C33.2475 5.65782 31.6575 4.99928 30 4.99928C24.4513 4.99928 15.5487 4.99928 10 4.99928C8.3425 4.99928 6.75249 5.65782 5.58062 6.82989C4.40874 8.00196 3.75 9.59153 3.75 11.2492C3.75 13.7492 3.75 16.2492 3.75 16.2492C3.75 16.9396 4.30937 17.4992 5 17.4992H35C35.6906 17.4992 36.25 16.9396 36.25 16.2492V11.2492ZM33.75 14.9992V11.2492C33.75 10.2546 33.355 9.30091 32.6519 8.59758C31.9481 7.89425 30.9944 7.49926 30 7.49926C24.4513 7.49926 15.5487 7.49926 10 7.49926C9.00563 7.49926 8.05187 7.89425 7.34812 8.59758C6.64499 9.30091 6.25 10.2546 6.25 11.2492V14.9992H33.75Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M12.5009 12.5H27.501C28.191 12.5 28.7512 11.94 28.7512 11.25C28.7512 10.56 28.191 10 27.501 10H12.5009C11.8109 10 11.2507 10.56 11.2507 11.25C11.2507 11.94 11.8109 12.5 12.5009 12.5Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.75 16.25V36.25C13.75 36.94 14.31 37.5 15 37.5C15.69 37.5 16.25 36.94 16.25 36.25V16.25C16.25 15.56 15.69 15 15 15C14.31 15 13.75 15.56 13.75 16.25Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M23.75 16.25V36.25C23.75 36.94 24.31 37.5 25 37.5C25.69 37.5 26.25 36.94 26.25 36.25V16.25C26.25 15.56 25.69 15 25 15C24.31 15 23.75 15.56 23.75 16.25Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M35 25H5C4.31 25 3.75031 25.56 3.75031 26.25C3.75031 26.94 4.31 27.5 5 27.5H35C35.69 27.5 36.2497 26.94 36.2497 26.25C36.2497 25.56 35.69 25 35 25Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.75 7.5V3.75C13.75 3.06 13.19 2.50032 12.5 2.50032C11.81 2.50032 11.25 3.06 11.25 3.75V7.5C11.25 8.19 11.81 8.74968 12.5 8.74968C13.19 8.74968 13.75 8.19 13.75 7.5Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M28.75 7.5V3.75C28.75 3.06 28.19 2.50032 27.5 2.50032C26.81 2.50032 26.25 3.06 26.25 3.75V7.5C26.25 8.19 26.81 8.74968 27.5 8.74968C28.19 8.74968 28.75 8.19 28.75 7.5Z" fill="white"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_537_73">
+                <rect width="40" height="40" fill="white"/>
+              </clipPath>
+            </defs>
+          </svg>
+        </div>  
+        <!-- Texto de la característica -->
+        <p class="features__text">Share<br>Events</p>
+      </div>
+
+      <!-- Característica 3: Get Information -->
+      <div class="features__item">
+        <div class="features__icon-box">
+          <!-- Icono SVG (copiar path de Figma) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <g clip-path="url(#clip0_537_88)">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M36.25 10C36.25 8.3425 35.5912 6.75281 34.4194 5.58063C33.2475 4.40844 31.6575 3.75 30 3.75C24.4513 3.75 15.5487 3.75 10 3.75C8.3425 3.75 6.7525 4.40844 5.58062 5.58063C4.40875 6.75281 3.75 8.3425 3.75 10C3.75 14.3628 3.75 20 3.75 20C3.75 20.6903 4.30937 21.25 5 21.25H35C35.6906 21.25 36.25 20.6903 36.25 20V10ZM33.75 18.75V10C33.75 9.00531 33.355 8.05156 32.6519 7.34844C31.9481 6.645 30.9944 6.25 30 6.25C24.4513 6.25 15.5487 6.25 10 6.25C9.00563 6.25 8.05188 6.645 7.34812 7.34844C6.645 8.05156 6.25 9.00531 6.25 10V18.75H33.75Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M6.25 21.25V30C6.25 30.9947 6.645 31.9484 7.34812 32.6516C8.05188 33.355 9.00563 33.75 10 33.75C15.5487 33.75 24.4513 33.75 30 33.75C30.9944 33.75 31.9481 33.355 32.6519 32.6516C33.355 31.9484 33.75 30.9947 33.75 30C33.75 29.31 34.31 28.75 35 28.75C35.69 28.75 36.25 29.31 36.25 30C36.25 31.6575 35.5912 33.2472 34.4194 34.4194C33.2475 35.5916 31.6575 36.25 30 36.25C24.4513 36.25 15.5487 36.25 10 36.25C8.3425 36.25 6.7525 35.5916 5.58062 34.4194C4.40875 33.2472 3.75 31.6575 3.75 30V20C3.75 19.3097 4.30937 18.75 5 18.75H35C35.6906 18.75 36.25 19.3097 36.25 20C36.25 20 36.25 22.2462 36.25 25C36.25 25.69 35.69 26.25 35 26.25C34.31 26.25 33.75 25.69 33.75 25V21.25H6.25Z" fill="white"/>
+              <path d="M15 10H10V15H15V10Z" fill="#DB2A6B"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M16.25 10C16.25 9.30937 15.6906 8.75 15 8.75H10C9.30937 8.75 8.75 9.30937 8.75 10V15C8.75 15.6906 9.30937 16.25 10 16.25H15C15.6906 16.25 16.25 15.6906 16.25 15V10ZM11.25 11.25V13.75H13.75V11.25H11.25Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M20 11.25H30.0001C30.6901 11.25 31.2501 10.69 31.2501 10C31.2501 9.31 30.6901 8.75 30.0001 8.75H20C19.31 8.75 18.75 9.31 18.75 10C18.75 10.69 19.31 11.25 20 11.25Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M20 16.25H30.0001C30.6901 16.25 31.2501 15.69 31.2501 15C31.2501 14.31 30.6901 13.75 30.0001 13.75H20C19.31 13.75 18.75 14.31 18.75 15C18.75 15.69 19.31 16.25 20 16.25Z" fill="white"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M33.5356 33.5356C32.5981 34.4731 31.3263 35 30 35H20L16.25 31.25L23.75 23.75L33.5356 33.5356ZM20 35H10C8.67376 35 7.40189 34.4731 6.46439 33.5356L12.5 27.5L20 35Z" fill="#DB2A6B"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M16.25 29.4825L22.8663 22.8662C23.3544 22.3781 24.1456 22.3781 24.6338 22.8662L34.4194 32.6519C34.9063 33.1387 34.9075 33.9281 34.4219 34.4169C34.4219 34.4169 34.4219 34.4169 34.4194 34.4194C33.2475 35.5912 31.6575 36.25 30 36.25H20H10C8.3425 36.25 6.7525 35.5912 5.58063 34.4194L5.57813 34.4169C5.09251 33.9281 5.09375 33.1387 5.58063 32.6519L11.6163 26.6162C12.1044 26.1281 12.8956 26.1281 13.3838 26.6162L16.25 29.4825ZM31.6163 33.3838L23.75 25.5175L18.0175 31.25L20.5175 33.75H30C30.565 33.75 31.1169 33.6225 31.6163 33.3838ZM16.9825 33.75L12.5 29.2675L8.38375 33.3838C8.88375 33.6225 9.43563 33.75 10 33.75H16.9825Z" fill="white"/>
+            </g>
+            <defs>
+              <clipPath id="clip0_537_88">
+                <rect width="40" height="40" fill="white"/>
+              </clipPath>
+            </defs>
+          </svg>
+        </div>  
+        <!-- Texto de la característica -->
+        <p class="features__text">Get<br>Information</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+
+</html>
